@@ -1,9 +1,9 @@
-### ebueula.dll
+## ebueula.dll
 
 1. 0019E0: Hexadecimal 83 EC 08 -> 89 F0 C3. Never show the EULA when launching the game by bypassing the registry key check.
 
 
-### Freelancer.exe
+## Freelancer.exe
 
 1. 00014E: Hexadecimal 0F -> 2F. Allows Freelancer to use 4GB of virtual memory instead of 2GB.
 2. 02477A: Hexadecimal CA 02 -> 00 00. Removes window borders when Freelancer is running in a window #1.*
