@@ -1,6 +1,6 @@
 # Known patches that cannot be applied with FLPatch
 
-**NOTE:** If you found a patch that does not work with FLPatch but is not listed here, [please submit an issue](https://github.com/BC46/FLPatch/issues). It may be possible to make the patch work.
+**NOTE:** If you find a patch that does not work with FLPatch but is not listed here, [please submit an issue](https://github.com/BC46/FLPatch/issues). It may be possible to make the patch work.
 
 ## ebueula.dll
 
