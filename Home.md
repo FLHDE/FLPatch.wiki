@@ -1,5 +1,7 @@
 # Known patches that cannot be applied with FLPatch
 
+**NOTE:** If you found a patch that does not work with FLPatch but is not listed here, [please submit an issue](https://github.com/BC46/FLPatch/issues). It may be possible to make the patch work.
+
 ## ebueula.dll
 
 - 0019E0: Hexadecimal 83 EC 08 -> 89 F0 C3. Never show the EULA when launching the game by bypassing the registry key check.
